@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bilal AI Dashboard</title>
+  <style>
+    /* ===== Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0f172a;
+      color: #fff;
+      display: flex;
+      min-height: 100vh;
+      overflow-y: auto; /* ✅ scroll enabled */
+    }
+
+    /* ===== Sidebar ===== */
+    .sidebar {
+      width: 230px;
+      background: #1e293b;
+      color: #fff;
+      padding-top: 20px;
+      flex-shrink: 0;
+      height: 100vh;
+      position: sticky;
+      top: 0;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 20px;
+      margin: 5px 10px;
+      border-radius: 10px;
+      transition: 0.2s;
+    }
+
+    .sidebar a:hover {
+      background-color: #3b82f6;
+    }
+
+    .logout {
+      background: #ef4444;
+      text-align: center;
+      margin: 40px 10px 0 10px;
+      padding: 10px;
+      border-radius: 10px;
+      color: #fff;
+    }
+
+    /* ===== Main Content ===== */
+    .main-content {
+      flex-grow: 1;
+      padding: 30px;
+      overflow-y: auto;
+      min-height: 100vh;
+    }
+
+    .main-content h1 {
+      font-size: 2em;
+      margin-bottom: 25px;
+    }
+
+    /* ===== Cards ===== */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 230px;
+      padding: 25px;
+      border-radius: 15px;
+      color: white;
+      font-weight: 600;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .purple { background: #6d28d9; }
+    .blue { background: #3b82f6; }
+    .green { background: #10b981; }
+
+    /* ===== Responsive for mobile ===== */
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+      }
+      .main-content {
+        margin-left: 0;
+        padding: 20px;
+      }
+      .cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Sidebar ===== -->
+  <div class="sidebar">
+    <h2>BILAL</h2>
+    <a href="#">Overview</a>
+    <a href="#">My Orders</a>
+    <a href="#">Deposits</a>
+    <div class="logout">Logout</div>
+  </div>
+
+  <!-- ===== Main Content ===== -->
+  <div class="main-content">
+    <h1>Dashboard Overview</h1>
+
+    <div class="cards">
+      <div class="card purple">Current Balance: Rs 0</div>
+      <div class="card blue">Total Orders: 0</div>
+      <div class="card green">Completed Orders: 0</div>
+    </div>
+
+    <br /><br />
+    <h2>Recent Updates</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam commodo ligula ut ante malesuada, nec ullamcorper sapien lacinia.</p>
+
+    <p style="margin-top: 20px;">Scroll test content ↓↓↓</p>
+    <div style="height: 600px;"></div> <!-- just for testing scroll -->
+  </div>
+</body>
+</html>
